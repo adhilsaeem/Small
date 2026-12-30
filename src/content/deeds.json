@@ -1,0 +1,818 @@
+[
+  {
+    "id": "fard-adhan",
+    "category": "fard",
+    "difficulty": 1,
+    "anchors": [
+      "adhan:fajr",
+      "adhan:dhuhr",
+      "adhan:asr",
+      "adhan:maghrib",
+      "adhan:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 300,
+        "action": {
+          "ml": "ഞാൻ എഴുന്നേറ്റ് വുളൂഅ് ചെയ്ത് നിസ്കരിക്കും",
+          "en": "I will get up, make wudu and pray"
+        }
+      },
+      {
+        "seconds": 300,
+        "action": {
+          "ml": "15 മിനിറ്റിനുള്ളിൽ ഞാൻ നിസ്കാരം തുടങ്ങും",
+          "en": "I will begin the prayer within 15 minutes"
+        }
+      },
+      {
+        "seconds": 900,
+        "action": {
+          "ml": "കഴിയുമെങ്കിൽ ഞാൻ ജമാഅത്തായി നിസ്കരിക്കും",
+          "en": "I will pray in jama'ah when I am able"
+        }
+      }
+    ],
+    "source": "Qur'an 4:103",
+    "duringPause": false,
+    "status": "draft",
+    "note": "Offered when an obligatory prayer was missed. Please check the framing and the jama'ah wording for women and travellers."
+  },
+  {
+    "id": "fard-fajr-prep",
+    "category": "fard",
+    "difficulty": 1,
+    "anchors": [
+      "sleep"
+    ],
+    "steps": [
+      {
+        "seconds": 20,
+        "action": {
+          "ml": "സുബ്ഹിന് അലാറം വെച്ച്, എഴുന്നേറ്റ് നിസ്കരിക്കുമെന്ന് ഉറപ്പിക്കും",
+          "en": "I will set an alarm for Subh and firmly intend to get up and pray"
+        }
+      },
+      {
+        "seconds": 30,
+        "action": {
+          "ml": "അലാറം വെച്ച് ഫോൺ കട്ടിലിൽ നിന്ന് അകലെ വെക്കും",
+          "en": "I will set the alarm and leave the phone away from the bed"
+        }
+      },
+      {
+        "seconds": 60,
+        "action": {
+          "ml": "അലാറം വെച്ച്, ഫോൺ അകലെ വെച്ച്, പതിവിലും നേരത്തെ കിടക്കും",
+          "en": "I will set the alarm, leave the phone away, and go to bed earlier than usual"
+        }
+      }
+    ],
+    "source": "Qur'an 4:103",
+    "duringPause": false,
+    "status": "draft",
+    "note": "Offered when Subh was the prayer to support."
+  },
+  {
+    "id": "sunnah-before-fajr",
+    "category": "salah",
+    "difficulty": 2,
+    "practice": "rawatib",
+    "anchors": [
+      "before:fajr"
+    ],
+    "steps": [
+      {
+        "seconds": 150,
+        "action": {
+          "ml": "ഞാൻ 2 റക്അത്ത് സുന്നത്ത് നിസ്കരിക്കും",
+          "en": "I will pray 2 rak'ahs of sunnah"
+        }
+      }
+    ],
+    "source": "Muslim 725",
+    "needsWudu": true,
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "sunnah-after-maghrib",
+    "category": "salah",
+    "difficulty": 2,
+    "practice": "rawatib",
+    "anchors": [
+      "after:maghrib"
+    ],
+    "steps": [
+      {
+        "seconds": 150,
+        "action": {
+          "ml": "ഞാൻ 2 റക്അത്ത് സുന്നത്ത് നിസ്കരിക്കും",
+          "en": "I will pray 2 rak'ahs of sunnah"
+        }
+      }
+    ],
+    "source": "Bukhari 1180; Muslim 728",
+    "needsWudu": true,
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "witr",
+    "category": "salah",
+    "difficulty": 2,
+    "practice": "witr",
+    "anchors": [
+      "after:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 90,
+        "action": {
+          "ml": "ഞാൻ 1 റക്അത്ത് വിത്ർ നിസ്കരിക്കും",
+          "en": "I will pray 1 rak'ah of Witr"
+        }
+      },
+      {
+        "seconds": 240,
+        "action": {
+          "ml": "ഞാൻ 3 റക്അത്ത് വിത്ർ നിസ്കരിക്കും",
+          "en": "I will pray 3 rak'ahs of Witr"
+        }
+      }
+    ],
+    "source": "Bukhari 998; Abu Dawud 1422",
+    "needsWudu": true,
+    "duringPause": false,
+    "status": "draft",
+    "note": "Shafi'i minimum of one rak'ah. Please confirm it is right to suggest one as a regular starting point."
+  },
+  {
+    "id": "duha",
+    "category": "salah",
+    "difficulty": 2,
+    "practice": "duha",
+    "anchors": [
+      "forenoon"
+    ],
+    "steps": [
+      {
+        "seconds": 180,
+        "action": {
+          "ml": "ഞാൻ 2 റക്അത്ത് ളുഹാ നിസ്കരിക്കും",
+          "en": "I will pray 2 rak'ahs of Duha"
+        }
+      },
+      {
+        "seconds": 360,
+        "action": {
+          "ml": "ഞാൻ 4 റക്അത്ത് ളുഹാ നിസ്കരിക്കും",
+          "en": "I will pray 4 rak'ahs of Duha"
+        }
+      }
+    ],
+    "source": "Muslim 720",
+    "needsWudu": true,
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "siwak",
+    "category": "salah",
+    "difficulty": 1,
+    "anchors": [
+      "before:fajr",
+      "before:dhuhr",
+      "before:asr",
+      "before:maghrib",
+      "before:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 30,
+        "action": {
+          "ml": "ഞാൻ മിസ്‌വാക്ക് ചെയ്യും",
+          "en": "I will use a miswak"
+        }
+      }
+    ],
+    "source": "Bukhari 887",
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "tasbih-after-salah",
+    "category": "dhikr",
+    "difficulty": 1,
+    "practice": "adhkar",
+    "anchors": [
+      "after:fajr",
+      "after:dhuhr",
+      "after:asr",
+      "after:maghrib",
+      "after:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 30,
+        "action": {
+          "ml": "സുബ്ഹാനല്ലാഹ്, അൽഹംദു ലില്ലാഹ്, അല്ലാഹു അക്ബർ എന്നിവ 10 തവണ വീതം ചൊല്ലും",
+          "en": "I will say Subhanallah, Alhamdulillah and Allahu akbar 10 times each"
+        }
+      },
+      {
+        "seconds": 90,
+        "action": {
+          "ml": "സുബ്ഹാനല്ലാഹ്, അൽഹംദു ലില്ലാഹ്, അല്ലാഹു അക്ബർ എന്നിവ 33 തവണ വീതം ചൊല്ലും",
+          "en": "I will say Subhanallah, Alhamdulillah and Allahu akbar 33 times each"
+        }
+      }
+    ],
+    "arabic": "سُبْحَانَ اللهِ • الْحَمْدُ لِلَّهِ • اللهُ أَكْبَرُ",
+    "meaning": {
+      "ml": "അല്ലാഹു പരിശുദ്ധൻ • സർവ്വ സ്തുതിയും അല്ലാഹുവിന് • അല്ലാഹു ഏറ്റവും വലിയവൻ",
+      "en": "Glory be to Allah • Praise be to Allah • Allah is the greatest"
+    },
+    "source": "Bukhari 6329 (10 each); Muslim 597 (33 each)",
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "istighfar-after-salah",
+    "category": "dhikr",
+    "difficulty": 1,
+    "practice": "adhkar",
+    "anchors": [
+      "after:fajr",
+      "after:dhuhr",
+      "after:asr",
+      "after:maghrib",
+      "after:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 8,
+        "action": {
+          "ml": "ഞാൻ 3 തവണ അസ്തഗ്ഫിറുല്ലാഹ് ചൊല്ലും",
+          "en": "I will say Astaghfirullah 3 times"
+        }
+      }
+    ],
+    "arabic": "أَسْتَغْفِرُ اللهَ",
+    "meaning": {
+      "ml": "അല്ലാഹുവിനോട് ഞാൻ പൊറുക്കലിനെ തേടുന്നു",
+      "en": "I seek Allah's forgiveness"
+    },
+    "source": "Muslim 591",
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "ayat-al-kursi",
+    "category": "quran",
+    "difficulty": 2,
+    "practice": "adhkar",
+    "anchors": [
+      "after:fajr",
+      "after:isha",
+      "after:maghrib"
+    ],
+    "steps": [
+      {
+        "seconds": 45,
+        "action": {
+          "ml": "ഞാൻ ആയത്തുൽ കുർസി ഓതും",
+          "en": "I will recite Ayat al-Kursi"
+        }
+      }
+    ],
+    "source": "Qur'an 2:255; Nasa'i, Sunan al-Kubra 9928",
+    "duringPause": false,
+    "status": "draft",
+    "note": "The Kubra number could not be checked. Please verify it."
+  },
+  {
+    "id": "swalath",
+    "category": "dhikr",
+    "difficulty": 1,
+    "practice": "swalath",
+    "anchors": [
+      "after:maghrib",
+      "after:asr",
+      "after:fajr",
+      "commute",
+      "wake"
+    ],
+    "steps": [
+      {
+        "seconds": 15,
+        "action": {
+          "ml": "ഞാൻ 3 തവണ നബി ﷺ യുടെ മേൽ സ്വലാത്ത് ചൊല്ലും",
+          "en": "I will send swalath on the Prophet ﷺ 3 times"
+        }
+      },
+      {
+        "seconds": 45,
+        "action": {
+          "ml": "ഞാൻ 10 തവണ നബി ﷺ യുടെ മേൽ സ്വലാത്ത് ചൊല്ലും",
+          "en": "I will send swalath on the Prophet ﷺ 10 times"
+        }
+      },
+      {
+        "seconds": 150,
+        "action": {
+          "ml": "ഞാൻ 33 തവണ നബി ﷺ യുടെ മേൽ സ്വലാത്ത് ചൊല്ലും",
+          "en": "I will send swalath on the Prophet ﷺ 33 times"
+        }
+      }
+    ],
+    "arabic": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ",
+    "meaning": {
+      "ml": "അല്ലാഹുവേ, ഞങ്ങളുടെ നേതാവ് മുഹമ്മദ് നബിക്കും കുടുംബത്തിനും അനുചരർക്കും നീ സ്വലാത്തും സലാമും ചൊരിയേണമേ",
+      "en": "O Allah, send blessings and peace on our master Muhammad, his family and his companions"
+    },
+    "source": "Muslim 408",
+    "duringPause": true,
+    "status": "draft",
+    "note": "The counts are only small practical steps, not numbers taken from a hadith."
+  },
+  {
+    "id": "subhanallahi-wabihamdihi",
+    "category": "dhikr",
+    "difficulty": 1,
+    "anchors": [
+      "commute",
+      "after:fajr",
+      "wake",
+      "after:asr"
+    ],
+    "steps": [
+      {
+        "seconds": 15,
+        "action": {
+          "ml": "ഞാൻ 10 തവണ സുബ്ഹാനല്ലാഹി വബിഹംദിഹി ചൊല്ലും",
+          "en": "I will say Subhanallahi wa bihamdihi 10 times"
+        }
+      },
+      {
+        "seconds": 45,
+        "action": {
+          "ml": "ഞാൻ 33 തവണ സുബ്ഹാനല്ലാഹി വബിഹംദിഹി ചൊല്ലും",
+          "en": "I will say Subhanallahi wa bihamdihi 33 times"
+        }
+      },
+      {
+        "seconds": 140,
+        "action": {
+          "ml": "ഞാൻ 100 തവണ സുബ്ഹാനല്ലാഹി വബിഹംദിഹി ചൊല്ലും",
+          "en": "I will say Subhanallahi wa bihamdihi 100 times"
+        }
+      }
+    ],
+    "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+    "meaning": {
+      "ml": "അല്ലാഹു പരിശുദ്ധൻ, അവന് സ്തുതി",
+      "en": "Glory and praise be to Allah"
+    },
+    "source": "Bukhari 6405 (100 in a day)",
+    "duringPause": true,
+    "status": "draft",
+    "note": "10 and 33 are practical steps towards the 100 in the hadith."
+  },
+  {
+    "id": "bismillah-meal",
+    "category": "dhikr",
+    "difficulty": 1,
+    "anchors": [
+      "meal"
+    ],
+    "steps": [
+      {
+        "seconds": 4,
+        "action": {
+          "ml": "തുടങ്ങുമ്പോൾ ഞാൻ ബിസ്മില്ലാഹ് ചൊല്ലും",
+          "en": "I will say Bismillah as I begin"
+        }
+      },
+      {
+        "seconds": 8,
+        "action": {
+          "ml": "തുടങ്ങുമ്പോൾ ബിസ്മില്ലാഹ്, കഴിഞ്ഞാൽ അൽഹംദു ലില്ലാഹ് ചൊല്ലും",
+          "en": "I will say Bismillah at the start and Alhamdulillah at the end"
+        }
+      }
+    ],
+    "arabic": "بِسْمِ اللهِ",
+    "meaning": {
+      "ml": "അല്ലാഹുവിന്റെ നാമത്തിൽ",
+      "en": "In the name of Allah"
+    },
+    "source": "Bukhari 5376",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "sleep-dua",
+    "category": "dhikr",
+    "difficulty": 1,
+    "practice": "sleepdua",
+    "anchors": [
+      "sleep"
+    ],
+    "steps": [
+      {
+        "seconds": 8,
+        "action": {
+          "ml": "ഞാൻ ഉറങ്ങാനുള്ള ദുആ ചൊല്ലും",
+          "en": "I will say the dua for sleeping"
+        }
+      }
+    ],
+    "arabic": "بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+    "meaning": {
+      "ml": "നിന്റെ നാമത്തിൽ ഞാൻ മരിക്കുകയും ജീവിക്കുകയും ചെയ്യുന്നു",
+      "en": "In Your name I die and I live"
+    },
+    "source": "Bukhari 6312",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "wake-dua",
+    "category": "dhikr",
+    "difficulty": 1,
+    "anchors": [
+      "wake"
+    ],
+    "steps": [
+      {
+        "seconds": 10,
+        "action": {
+          "ml": "ഞാൻ ഉണരുമ്പോഴുള്ള ദുആ ചൊല്ലും",
+          "en": "I will say the dua for waking"
+        }
+      }
+    ],
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "meaning": {
+      "ml": "നമ്മെ മരിപ്പിച്ച ശേഷം ജീവിപ്പിച്ച അല്ലാഹുവിന് സ്തുതി, അവനിലേക്കാണ് മടക്കം",
+      "en": "Praise be to Allah who gave us life after causing us to die, and to Him is the resurrection"
+    },
+    "source": "Bukhari 6312",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "leaving-dua",
+    "category": "dhikr",
+    "difficulty": 1,
+    "anchors": [
+      "leaving"
+    ],
+    "steps": [
+      {
+        "seconds": 10,
+        "action": {
+          "ml": "ഞാൻ വീട്ടിൽ നിന്നിറങ്ങുമ്പോഴുള്ള ദുആ ചൊല്ലും",
+          "en": "I will say the dua for leaving home"
+        }
+      }
+    ],
+    "arabic": "بِسْمِ اللهِ، تَوَكَّلْتُ عَلَى اللهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+    "meaning": {
+      "ml": "അല്ലാഹുവിന്റെ നാമത്തിൽ, അല്ലാഹുവിൽ ഞാൻ ഭരമേൽപ്പിച്ചു, അല്ലാഹുവിനെക്കൊണ്ടല്ലാതെ ഒരു കഴിവും ശക്തിയുമില്ല",
+      "en": "In the name of Allah, I rely on Allah; there is no might or power except through Allah"
+    },
+    "source": "Abu Dawud 5095; Tirmidhi 3426",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "answer-adhan",
+    "category": "dhikr",
+    "difficulty": 1,
+    "anchors": [
+      "adhan:maghrib",
+      "adhan:asr",
+      "adhan:dhuhr",
+      "adhan:isha",
+      "adhan:fajr"
+    ],
+    "steps": [
+      {
+        "seconds": 150,
+        "action": {
+          "ml": "ബാങ്ക് വിളിക്കുന്നയാൾ പറയുന്നത് ഞാൻ ഏറ്റുചൊല്ലും",
+          "en": "I will repeat the words after the muezzin"
+        }
+      }
+    ],
+    "source": "Bukhari 611",
+    "duringPause": false,
+    "status": "draft",
+    "note": "The words answered differently (hayya ala...) are not explained in the app. During a pause it stays hidden for now; please advise."
+  },
+  {
+    "id": "travel-dua",
+    "category": "dhikr",
+    "difficulty": 2,
+    "anchors": [
+      "commute"
+    ],
+    "steps": [
+      {
+        "seconds": 15,
+        "action": {
+          "ml": "ഞാൻ യാത്രയുടെ ദുആ ചൊല്ലും",
+          "en": "I will say the dua for travelling"
+        }
+      }
+    ],
+    "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنْقَلِبُونَ",
+    "meaning": {
+      "ml": "ഇതിനെ നമുക്ക് കീഴ്പെടുത്തിത്തന്നവൻ പരിശുദ്ധൻ, നമുക്ക് അതിന് കഴിയുമായിരുന്നില്ല. നാം നമ്മുടെ റബ്ബിലേക്ക് മടങ്ങുന്നവരാണ്",
+      "en": "Glory be to Him who made this serve us, for we could not have done it ourselves; and to our Lord we return"
+    },
+    "source": "Qur'an 43:13-14; Muslim 1342",
+    "duringPause": false,
+    "status": "draft",
+    "note": "Qur'anic wording said as dua. Hidden during a pause until you advise."
+  },
+  {
+    "id": "quran-few-ayahs",
+    "category": "quran",
+    "difficulty": 2,
+    "practice": "quran",
+    "anchors": [
+      "after:fajr",
+      "after:maghrib",
+      "after:isha"
+    ],
+    "steps": [
+      {
+        "seconds": 45,
+        "action": {
+          "ml": "ഞാൻ ഖുർആനിൽ നിന്ന് 3 ആയത്ത് ഓതും",
+          "en": "I will recite 3 ayahs of the Qur'an"
+        }
+      },
+      {
+        "seconds": 120,
+        "action": {
+          "ml": "ഞാൻ ഖുർആനിൽ നിന്ന് അര പേജ് ഓതും",
+          "en": "I will recite half a page of the Qur'an"
+        }
+      },
+      {
+        "seconds": 240,
+        "action": {
+          "ml": "ഞാൻ ഖുർആനിൽ നിന്ന് ഒരു പേജ് ഓതും",
+          "en": "I will recite one page of the Qur'an"
+        }
+      }
+    ],
+    "source": "Bukhari 5027; Bukhari 6464",
+    "needsWudu": true,
+    "duringPause": false,
+    "status": "draft"
+  },
+  {
+    "id": "three-quls-sleep",
+    "category": "quran",
+    "difficulty": 1,
+    "practice": "sleepdua",
+    "anchors": [
+      "sleep"
+    ],
+    "steps": [
+      {
+        "seconds": 30,
+        "action": {
+          "ml": "ഇഖ്‌ലാസ്, ഫലഖ്, നാസ് എന്നീ സൂറത്തുകൾ ഓരോ തവണ ഓതും",
+          "en": "I will recite al-Ikhlas, al-Falaq and an-Nas once each"
+        }
+      },
+      {
+        "seconds": 80,
+        "action": {
+          "ml": "ഇഖ്‌ലാസ്, ഫലഖ്, നാസ് എന്നിവ 3 തവണ വീതം ഓതും",
+          "en": "I will recite al-Ikhlas, al-Falaq and an-Nas 3 times each"
+        }
+      }
+    ],
+    "source": "Bukhari 5017",
+    "duringPause": false,
+    "status": "draft",
+    "note": "Hidden during a pause until you advise on reciting these as dhikr."
+  },
+  {
+    "id": "daily-coin",
+    "category": "charity",
+    "difficulty": 1,
+    "practice": "sadaqah",
+    "anchors": [
+      "after:fajr",
+      "leaving",
+      "after:maghrib",
+      "wake"
+    ],
+    "steps": [
+      {
+        "seconds": 8,
+        "action": {
+          "ml": "വീട്ടിലെ സ്വദഖ പെട്ടിയിൽ ഞാൻ ഒരു നാണയം ഇടും",
+          "en": "I will put one coin in a sadaqah box at home"
+        }
+      },
+      {
+        "seconds": 10,
+        "action": {
+          "ml": "വീട്ടിലെ സ്വദഖ പെട്ടിയിൽ ഞാൻ 10 രൂപ ഇടും",
+          "en": "I will put ₹10 in a sadaqah box at home"
+        }
+      }
+    ],
+    "source": "Bukhari 1442; Bukhari 1417",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "clear-path",
+    "category": "charity",
+    "difficulty": 1,
+    "practice": "sadaqah",
+    "anchors": [
+      "leaving",
+      "commute"
+    ],
+    "steps": [
+      {
+        "seconds": 10,
+        "action": {
+          "ml": "വഴിയിൽ തടസ്സമായ ഒരു സാധനം ഞാൻ മാറ്റിവെക്കും",
+          "en": "I will move one harmful thing out of the way"
+        }
+      }
+    ],
+    "source": "Bukhari 2989; Muslim 35",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "water-for-birds",
+    "category": "charity",
+    "difficulty": 1,
+    "anchors": [
+      "wake",
+      "after:fajr"
+    ],
+    "steps": [
+      {
+        "seconds": 40,
+        "action": {
+          "ml": "പക്ഷികൾക്കോ മൃഗങ്ങൾക്കോ ഞാൻ അല്പം വെള്ളം വെക്കും",
+          "en": "I will put out a little water for birds or animals"
+        }
+      }
+    ],
+    "source": "Bukhari 2363",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "salam-at-home",
+    "category": "character",
+    "difficulty": 1,
+    "practice": "salam",
+    "anchors": [
+      "home"
+    ],
+    "steps": [
+      {
+        "seconds": 4,
+        "action": {
+          "ml": "വീട്ടിലുള്ളവരോട് ഞാൻ സലാം പറയും",
+          "en": "I will say salam to my family"
+        }
+      },
+      {
+        "seconds": 30,
+        "action": {
+          "ml": "സലാം പറഞ്ഞ്, അവരുടെ വിശേഷം ചോദിക്കും",
+          "en": "I will say salam and ask how they are"
+        }
+      }
+    ],
+    "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+    "meaning": {
+      "ml": "അല്ലാഹുവിന്റെ രക്ഷയും കരുണയും അനുഗ്രഹങ്ങളും നിങ്ങൾക്കുണ്ടാകട്ടെ",
+      "en": "Peace be upon you, and the mercy and blessings of Allah"
+    },
+    "source": "Qur'an 24:61; Muslim 54",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "dua-for-parents",
+    "category": "character",
+    "difficulty": 1,
+    "practice": "parents",
+    "anchors": [
+      "after:maghrib",
+      "after:isha",
+      "after:fajr",
+      "after:asr",
+      "after:dhuhr",
+      "sleep"
+    ],
+    "steps": [
+      {
+        "seconds": 8,
+        "action": {
+          "ml": "മാതാപിതാക്കൾക്കു വേണ്ടി ഞാൻ ദുആ ചെയ്യും",
+          "en": "I will make dua for my parents"
+        }
+      }
+    ],
+    "arabic": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+    "meaning": {
+      "ml": "എന്റെ റബ്ബേ, ചെറുപ്പത്തിൽ അവർ എന്നെ വളർത്തിയതു പോലെ അവരോട് നീ കരുണ കാണിക്കേണമേ",
+      "en": "My Lord, have mercy on them as they raised me when I was small"
+    },
+    "source": "Qur'an 17:24",
+    "duringPause": true,
+    "status": "draft",
+    "note": "Qur'anic wording said as dua. Stays visible during a pause; please confirm."
+  },
+  {
+    "id": "kindness-to-parents",
+    "category": "character",
+    "difficulty": 1,
+    "practice": "parents",
+    "anchors": [
+      "home",
+      "meal"
+    ],
+    "steps": [
+      {
+        "seconds": 60,
+        "action": {
+          "ml": "ഉമ്മയോടോ ഉപ്പയോടോ (അല്ലെങ്കിൽ ഒരു മുതിർന്നയാളോട്) ഒരു മിനിറ്റ് സംസാരിക്കും",
+          "en": "I will talk for a minute with my mother or father (or an elder)"
+        }
+      },
+      {
+        "seconds": 120,
+        "action": {
+          "ml": "ഉമ്മയ്ക്കോ ഉപ്പയ്ക്കോ (അല്ലെങ്കിൽ ഒരു മുതിർന്നയാൾക്ക്) ഒരു ചെറിയ സഹായം ചെയ്യും",
+          "en": "I will do one small favour for my mother or father (or an elder)"
+        }
+      }
+    ],
+    "source": "Bukhari 5971",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "cheerful-face",
+    "category": "character",
+    "difficulty": 1,
+    "anchors": [
+      "leaving",
+      "home"
+    ],
+    "steps": [
+      {
+        "seconds": 3,
+        "action": {
+          "ml": "ആദ്യം കാണുന്നയാളോട് ഞാൻ പുഞ്ചിരിക്കും",
+          "en": "I will smile at the first person I meet"
+        }
+      }
+    ],
+    "source": "Tirmidhi 1956; Muslim 2626",
+    "duringPause": true,
+    "status": "draft"
+  },
+  {
+    "id": "guard-tongue",
+    "category": "character",
+    "difficulty": 2,
+    "practice": "tongue",
+    "anchors": [
+      "meal"
+    ],
+    "steps": [
+      {
+        "seconds": 15,
+        "action": {
+          "ml": "ആ സമയത്ത്, അവിടെയില്ലാത്ത ആരെക്കുറിച്ചും ഞാൻ മോശം പറയില്ല",
+          "en": "I will not speak badly of anyone who is absent while we eat"
+        }
+      }
+    ],
+    "source": "Qur'an 49:12; Bukhari 6018",
+    "duringPause": true,
+    "status": "draft"
+  }
+]

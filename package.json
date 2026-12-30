@@ -1,0 +1,36 @@
+{
+  "name": "cheriya-amal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:preview": "tsc --noEmit && vite build --mode preview --outDir dist-preview",
+    "build": "tsc --noEmit && tsx scripts/check-content.ts && vite build",
+    "check-content": "tsx scripts/check-content.ts",
+    "review-sheet": "tsx scripts/review-sheet.ts",
+    "e2e": "node tests/e2e/run.mjs"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^6.0.0",
+    "@fontsource/noto-sans-malayalam": "^6.0.0",
+    "adhan": "^4.4.6",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

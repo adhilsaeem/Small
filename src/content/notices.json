@@ -1,0 +1,46 @@
+[
+  {
+    "id": "opening-hadith",
+    "text": {
+      "ml": "അല്ലാഹുവിന് ഏറ്റവും ഇഷ്ടപ്പെട്ട കർമ്മങ്ങൾ പതിവായി ചെയ്യുന്നവയാണ്, അവ കുറച്ചാണെങ്കിലും.",
+      "en": "The deeds most beloved to Allah are the most constant, even if they are few."
+    },
+    "source": "Bukhari 6464, 6465; Muslim 783",
+    "status": "draft"
+  },
+  {
+    "id": "all-five-obligatory",
+    "text": {
+      "ml": "അഞ്ചു നേരത്തെ നിസ്കാരവും നിർബന്ധമാണ്. ഇത് അതിലേക്കുള്ള ഒരു സഹായം മാത്രമാണ്, പകരമല്ല. നഷ്ടപ്പെട്ടവ ഖളാഅ് വീട്ടണം; സംശയങ്ങൾ നിങ്ങളുടെ ഉസ്താദിനോട് ചോദിക്കുക.",
+      "en": "All five daily prayers are obligatory. This is a help towards them, never a replacement. Missed prayers must be made up; ask your usthad if you are unsure."
+    },
+    "note": "Shown whenever an obligatory prayer is being supported.",
+    "status": "draft"
+  },
+  {
+    "id": "pause-info",
+    "text": {
+      "ml": "ഹൈളിന്റെയോ നിഫാസിന്റെയോ ദിവസങ്ങളിൽ നിസ്കാരവും ഖുർആൻ പാരായണവും ഇവിടെ കാണിക്കില്ല, നഷ്ടമായി കണക്കാക്കുകയുമില്ല. ദിക്റും ദുആയും നല്ല പ്രവൃത്തികളും തുടരാം.",
+      "en": "During menstruation or postnatal bleeding, prayer and Qur'an recitation are hidden here and never counted as missed. Dhikr, dua and good deeds continue."
+    },
+    "note": "Please confirm the wording and the deeds marked usable during a pause.",
+    "status": "draft"
+  },
+  {
+    "id": "not-fatwa",
+    "text": {
+      "ml": "ഈ ആപ്പ് ഫത്‌വ നൽകുന്നില്ല. മതപരമായ സംശയങ്ങൾ നിങ്ങളുടെ ഉസ്താദിനോട് ചോദിക്കുക.",
+      "en": "This app does not give fatwas. Take religious questions to your own usthad."
+    },
+    "status": "draft"
+  },
+  {
+    "id": "interface-malayalam",
+    "text": {
+      "ml": "ആപ്പിലെ മുഴുവൻ മലയാള വാചകങ്ങളും (src/i18n/ml.json) ഒരു മലയാളി പരിശോധിച്ചു.",
+      "en": "All Malayalam interface text (src/i18n/ml.json) has been proofread by a native speaker."
+    },
+    "note": "A sign-off for the proofreader; not shown in the app.",
+    "status": "draft"
+  }
+]
